@@ -1,1 +1,1 @@
-{"version":66,"notes":"Cache successful WebUI --diag for 24h to prevent prime core spike on open","ts":1796156336881}
+{"version":67,"notes":"Remove 24h diag cache, clear stale cache from v66","ts":1796157168670}
