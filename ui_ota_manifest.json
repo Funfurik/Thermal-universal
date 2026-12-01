@@ -1,1 +1,1 @@
-{"version":64,"notes":"NPU + HMX/HVX temps only, instant fpsd v20 update","ts":1796154159286}
+{"version":65,"notes":"Fix fpsd v20 OTA install gate (< 20)","ts":1796154407277}
