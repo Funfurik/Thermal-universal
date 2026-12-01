@@ -1,1 +1,1 @@
-{"version":62,"notes":"crop: приоритет SurfaceView 3D render-буфера игры (fix 1657x763 vs 2608x1200); сброс stale crop-кэша; fpsd VER 16","ts":1794204369117}
+{"version":63,"notes":"NPU temp + HMX/HVX parts, SoC mW fix, pill FPS fix, fpsd v19","ts":1796153759171}
