@@ -1,1 +1,1 @@
-{"version":65,"notes":"Fix fpsd v20 OTA install gate (< 20)","ts":1796154407277}
+{"version":66,"notes":"Cache successful WebUI --diag for 24h to prevent prime core spike on open","ts":1796156336881}
