@@ -1,6 +1,12 @@
 # Danger Thermal Universal — changelog
 
 
+## v4.9.36-alpha
+- 🇷🇺 Улучшена стабильность работы и подключения WebUI.
+- 🇷🇺 Внутренние оптимизации и повышение надёжности модуля.
+- 🇬🇧 Improved WebUI connection stability and reliability.
+- 🇬🇧 Internal optimizations and overall module stability improvements.
+
 ## v4.9.35-alpha
 - 🇷🇺 Нативный фикс сохранения PMIC в WebUI и webui_boot.sh: значение температуры PMIC теперь напрямую передаётся в автозагрузку при сохранении конфигурации.
 - 🇬🇧 Native fix for PMIC limit persistence in WebUI and webui_boot.sh: PMIC temperature is directly passed into boot config on save.
