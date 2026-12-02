@@ -1,1 +1,1 @@
-{"version":71,"notes":"Шина GPU: живой уровень GMU (L0-L11) + МГц + fpsd v23","ts":1796202405421}
+{"version":72,"notes":"Фикс зависания fpsd на /proc/mounts (fpsd v24) + #GBUS L0-L11","ts":1796203269096}
