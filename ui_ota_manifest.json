@@ -1,1 +1,1 @@
-{"version":72,"notes":"Фикс зависания fpsd на /proc/mounts (fpsd v24) + #GBUS L0-L11","ts":1796203269096}
+{"version":73,"notes":"Компактный 3-строчный блок #GBUS / GMU / FRC + fpsd v25","ts":1796203780403}
