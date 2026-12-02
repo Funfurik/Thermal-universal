@@ -1,6 +1,14 @@
 # Danger Thermal Universal — changelog
 
 
+## v4.9.38-alpha
+- 🇷🇺 Улучшена производительность и отзывчивость WebUI.
+- 🇷🇺 Улучшения и исправления работы оверлея мониторинга.
+- 🇷🇺 Внутренние оптимизации и повышение стабильности модуля.
+- 🇬🇧 Improved WebUI performance and responsiveness.
+- 🇬🇧 Monitoring overlay improvements and fixes.
+- 🇬🇧 Internal optimizations and overall stability improvements.
+
 ## v4.9.36-alpha
 - 🇷🇺 Улучшена стабильность работы и подключения WebUI.
 - 🇷🇺 Внутренние оптимизации и повышение надёжности модуля.
