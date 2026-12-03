@@ -1,6 +1,12 @@
 # Danger Thermal Universal — changelog
 
 
+## v4.9.40-alpha
+- 🇷🇺 Полностью переработан оверлей мониторинга (нативный рендер): исправлены обрезка при смене масштаба, лишняя зона нажатия под свёрнутыми кольцами и задержки отклика настроек.
+- 🇷🇺 Обновлён fpsd (метрики GPU Bus / GMU).
+- 🇬🇧 Reworked monitoring overlay (native renderer): fixed scale clipping, stray touch hitbox below collapsed rings, and settings lag.
+- 🇬🇧 Updated fpsd (GPU Bus / GMU metrics).
+
 ## v4.9.38-alpha
 - 🇷🇺 Улучшена производительность и отзывчивость WebUI.
 - 🇷🇺 Улучшения и исправления работы оверлея мониторинга.
