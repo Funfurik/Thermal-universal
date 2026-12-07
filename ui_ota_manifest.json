@@ -1,1 +1,1 @@
-{"version":77,"notes":"Фикс отображения мощности батареи (#PWR) и частоты NPU в оверлее","ts":1796638856730}
+{"version":78,"notes":"Точный подсчёт FPS по wall_dt и present2present (без завышения averageFPS из TimeStats)","ts":1796640130403}
