@@ -1,1 +1,1 @@
-{"version":83,"notes":"Исправлено зависание FPS на нуле из-за накопления старых окон SurfaceFlinger. Единственный сборщик очищает статистику после каждого замера. FPS backend 32.","ts":1797018499388}
+{"version":84,"notes":"FPS backend33: precise SurfaceFlinger presentation timestamps; fixes inflated FPS during frame generation","ts":1797103902201}
