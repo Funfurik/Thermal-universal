@@ -1,1 +1,1 @@
-{"version":84,"notes":"FPS backend33: precise SurfaceFlinger presentation timestamps; fixes inflated FPS during frame generation","ts":1797103902201}
+{"version":85,"notes":"Исправлено зависание счётчиков циклов CPU после отключения и включения ядер. Автоматическое восстановление без перезапуска оверлея. WebUI v85, FPS backend34.","ts":1797241684243}
